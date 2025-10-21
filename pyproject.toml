@@ -1,0 +1,9 @@
+[project]
+name = "learn-python-dataclasses"
+version = "0.1.0"
+description = "A basic project to learn about the basics of dataclasses."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "marimo>=0.17.0",
+]
